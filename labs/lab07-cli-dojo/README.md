@@ -1,5 +1,6 @@
 # Lab 7 — CLI dojo
-Pair: <Baimagambet Alikhan> · Started: 11:31 · Finished: 11:35
+
+Baimagambet Alikhan · Started: 11:31 · Finished: 11:35
 
 Machine: Windows 10 Pro (DESKTOP-R8K54MI), Command Prompt (`cmd.exe`), working folder `C:\dojo`.
 
