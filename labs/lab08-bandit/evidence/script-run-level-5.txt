@@ -1,0 +1,18 @@
+$ ./scripts/bandit.sh 5 'whoami; ls -la inhere | head -5; find inhere -type f -size 1033c ! -executable'
+Connecting to bandit5@bandit.labs.overthewire.org on port 2220...
+                         _                     _ _ _   
+                        | |__   __ _ _ __   __| (_) |_ 
+                        | '_ \ / _` | '_ \ / _` | | __|
+                        | |_) | (_| | | | | (_| | | |_ 
+                        |_.__/ \__,_|_| |_|\__,_|_|\__|
+                      This is an OverTheWire game server. 
+            More information on http://www.overthewire.org/wargames
+backend: gibson-0
+bandit5
+total 88
+drwxr-x--- 22 root bandit5 4096 Oct 25 13:37 .
+drwxr-xr-x  3 root root    4096 Oct 25 13:37 ..
+drwxr-x---  2 root bandit5 4096 Oct 25 13:37 maybehere00
+drwxr-x---  2 root bandit5 4096 Oct 25 13:37 maybehere01
+inhere/maybehere07/.file2
+[exit 0]

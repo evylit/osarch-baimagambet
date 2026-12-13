@@ -1,0 +1,15 @@
+$ ./scripts/bandit.sh 12 'whoami; file data.txt; head -2 data.txt'
+Connecting to bandit12@bandit.labs.overthewire.org on port 2220...
+                         _                     _ _ _   
+                        | |__   __ _ _ __   __| (_) |_ 
+                        | '_ \ / _` | '_ \ / _` | | __|
+                        | |_) | (_| | | | | (_| | | |_ 
+                        |_.__/ \__,_|_| |_|\__,_|_|\__|
+                      This is an OverTheWire game server. 
+            More information on http://www.overthewire.org/wargames
+backend: gibson-0
+bandit12
+data.txt: ASCII text
+00000000: 1f8b 0808 ff05 de6a 0203 6461 7461 322e  .......j..data2.
+00000010: 6269 6e00 0149 02b6 fd42 5a68 3931 4159  bin..I...BZh91AY
+[exit 0]
