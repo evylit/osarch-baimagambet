@@ -1,0 +1,20 @@
+**********************
+PowerShell transcript start
+Start time: 20261207071535
+Username: LAB002-WINDOWS\lab002
+RunAs User: LAB002-WINDOWS\lab002
+Configuration Name: 
+Machine: LAB002-WINDOWS (Microsoft Windows NT 10.0.10240.0)
+Host Application: C:\Users\lab002\PowerShell7\pwsh.exe
+Process ID: 5888
+PSVersion: 7.7.0
+PSEdition: Core
+GitCommitId: 7.7.0
+OS: Microsoft Windows 10.0.10240
+Platform: Win32NT
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1, 6.0, 7.0
+PSRemotingProtocolVersion: 2.4
+SerializationVersion: 1.1.0.1
+WSManStackVersion: 3.0
+**********************
+Transcript started, output file is ~\lab09-powershell-help\evidence\help-session.txt
